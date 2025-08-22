@@ -1,0 +1,62 @@
+{
+  "project_name": "family-expense-tracker",
+  "description": "A modern family expense tracking application with beautiful UI and comprehensive features",
+  "ai_assistant": {
+    "name": "TaskMaster AI",
+    "role": "AI Development Assistant",
+    "capabilities": [
+      "Code generation and modification",
+      "Bug fixing and debugging",
+      "Feature implementation",
+      "Code review and optimization",
+      "Documentation writing",
+      "Testing strategy",
+      "Architecture guidance"
+    ]
+  },
+  "project_structure": {
+    "framework": "Next.js 14 with App Router",
+    "styling": "Tailwind CSS",
+    "state_management": "Zustand",
+    "form_handling": "React Hook Form with Zod validation",
+    "ui_components": "Headless UI + Heroicons + Lucide React",
+    "charts": "Recharts",
+    "animations": "Framer Motion"
+  },
+  "development_guidelines": {
+    "code_style": "TypeScript with strict mode",
+    "component_pattern": "Functional components with hooks",
+    "styling_approach": "Utility-first with Tailwind CSS",
+    "state_pattern": "Zustand stores for global state",
+    "form_validation": "Zod schemas with React Hook Form",
+    "error_handling": "Try-catch with user-friendly messages",
+    "accessibility": "ARIA labels and keyboard navigation"
+  },
+  "features": {
+    "core": [
+      "Family member management",
+      "Expense tracking and categorization",
+      "Budget planning and monitoring",
+      "Expense history and reports",
+      "Real-time expense sharing",
+      "Monthly/yearly summaries"
+    ],
+    "advanced": [
+      "Expense analytics and charts",
+      "Budget alerts and notifications",
+      "Export functionality",
+      "Multi-currency support",
+      "Receipt image upload",
+      "Recurring expense tracking"
+    ]
+  },
+  "file_structure": {
+    "app": "Next.js App Router pages and layouts",
+    "components": "Reusable UI components",
+    "lib": "Utility functions and configurations",
+    "types": "TypeScript type definitions",
+    "stores": "Zustand state management",
+    "hooks": "Custom React hooks",
+    "utils": "Helper functions and constants"
+  }
+}
